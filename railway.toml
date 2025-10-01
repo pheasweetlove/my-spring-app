@@ -1,0 +1,5 @@
+[build]
+builder = "nixpack"
+
+[deploy]
+startCommand = "java -jar build/libs/*.jar"
